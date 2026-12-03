@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:asystant_ai/asystant_ai.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'chat_flow_test.dart' show FakeTransport, settle;

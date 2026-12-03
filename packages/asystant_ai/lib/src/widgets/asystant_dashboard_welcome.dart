@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:asystant_ai/src/model/asystant_dashboard_content.dart';
 import 'package:asystant_ai/src/theme/asystant_theme.dart';

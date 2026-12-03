@@ -31,6 +31,11 @@ abstract final class AsystantFilePicker {
     for (final file in picked) {
       // Checked before reading, so a huge file is never loaded.
       final size = await file.length();
+      if (size == null) {
+        // The platform could not read the length, so the file is skipped.
+        issue ??= AttachmentIssue.unreadable;
+        continue;
+      }
       final rejected = policy.issueFor(
         filename: file.name,
         size: size,

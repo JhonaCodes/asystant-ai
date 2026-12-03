@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Aula-style activity pulse: only the icon moves, keeping its label readable.
 /// Reduced motion leaves the icon fully visible and stops the ticker.

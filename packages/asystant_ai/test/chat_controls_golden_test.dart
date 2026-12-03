@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:asystant_ai/asystant_ai.dart';
 import 'package:asystant_ai/src/widgets/asystant_glyph.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 

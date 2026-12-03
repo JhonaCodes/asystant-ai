@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Connects a finite normalized series, preserving the order supplied by the host.
 class ChartLinePainter extends CustomPainter {

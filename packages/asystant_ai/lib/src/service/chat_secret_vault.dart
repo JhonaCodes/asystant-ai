@@ -51,8 +51,9 @@ class ChatSecretVault {
         if (secret == null) missing = true;
         return secret;
       }
-      if (value is List)
+      if (value is List) {
         return value.map((child) => visit(child, field)).toList();
+      }
       if (value is Map) {
         return value.map(
           (key, child) => MapEntry(

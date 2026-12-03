@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 
@@ -9,6 +9,7 @@ import 'package:asystant_ai/src/service/asystant_link_opener.dart';
 import 'package:asystant_ai/src/theme/asystant_theme.dart';
 import 'package:asystant_ai/src/widgets/asystant_image_placeholder.dart';
 import 'package:asystant_ai/src/widgets/asystant_link_scope.dart';
+import 'package:asystant_ai/src/widgets/markdown_theme_style_sheet.dart';
 import 'package:asystant_ai/src/widgets/mermaid_markdown.dart';
 
 /// Renders Markdown an assistant wrote — paragraphs, lists, tables, code
@@ -104,8 +105,9 @@ class _AsystantMarkdownTextState extends State<AsystantMarkdownText> {
         children: [
           MarkdownBody(
             data: widget.text,
-            styleSheet: MarkdownStyleSheet.fromTheme(theme)
-                .copyWith(p: paragraph?.merge(widget.style) ?? widget.style),
+            styleSheet: theme.markdownStyleSheet.copyWith(
+              p: paragraph?.merge(widget.style) ?? widget.style,
+            ),
             fitContent: true,
             onTapLink: _onTapLink,
             imageBuilder: AsystantImagePlaceholder.new,

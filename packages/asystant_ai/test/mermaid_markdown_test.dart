@@ -1,5 +1,5 @@
 import 'package:asystant_ai/asystant_ai.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'mermaid_flowchart_parser_test.dart' show keelPlan;

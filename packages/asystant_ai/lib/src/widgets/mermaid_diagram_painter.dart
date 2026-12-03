@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import 'package:asystant_ai/src/mermaid/mermaid_edge.dart';
 import 'package:asystant_ai/src/mermaid/mermaid_scene.dart';

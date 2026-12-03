@@ -667,11 +667,13 @@ class ChatViewModel extends ViewModel<ChatState> {
     if (values.keys
         .toSet()
         .difference(request.fields.map((f) => f.name).toSet())
-        .isNotEmpty)
+        .isNotEmpty) {
       return;
+    }
     for (final field in request.fields) {
-      if (field.required && (values[field.name]?.trim().isEmpty ?? true))
+      if (field.required && (values[field.name]?.trim().isEmpty ?? true)) {
         return;
+      }
     }
     _privateInput!.complete(Map.unmodifiable(values));
   }
@@ -685,12 +687,14 @@ class ChatViewModel extends ViewModel<ChatState> {
     String title,
     List<PrivateInputField> fields,
   ) async {
-    if (!_current(epoch) || fields.isEmpty || _privateInput != null)
+    if (!_current(epoch) || fields.isEmpty || _privateInput != null) {
       return null;
+    }
     final names = fields.map((field) => field.name).toSet();
     if (names.length != fields.length ||
-        fields.any((field) => field.name.isEmpty))
+        fields.any((field) => field.name.isEmpty)) {
       return null;
+    }
     final waiter = Completer<Map<String, String>?>();
     _privateInput = waiter;
     updateState(
@@ -705,8 +709,9 @@ class ChatViewModel extends ViewModel<ChatState> {
     );
     final result = await waiter.future;
     if (identical(_privateInput, waiter)) _privateInput = null;
-    if (_current(epoch))
+    if (_current(epoch)) {
       updateState(state.copyWith(phase: .executing, clearPrivateInput: true));
+    }
     return _current(epoch) ? result : null;
   }
 

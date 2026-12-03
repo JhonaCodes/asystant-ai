@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Draws a signed bar between the supplied zero baseline and measurement.
 class ChartBarPainter extends CustomPainter {

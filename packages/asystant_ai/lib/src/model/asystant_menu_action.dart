@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// An action from the host app in the chat's conversation menu.
 class AsystantMenuAction {

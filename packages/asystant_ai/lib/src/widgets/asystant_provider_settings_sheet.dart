@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:reactive_notifier/reactive_notifier.dart';
 
 import 'package:asystant_ai/src/asystant_ai.dart';

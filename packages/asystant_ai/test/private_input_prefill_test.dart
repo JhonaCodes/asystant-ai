@@ -2,7 +2,7 @@
 // for, and shows an email field in clear with an email keyboard.
 import 'package:asystant_ai/asystant_ai.dart';
 import 'package:asystant_ai/src/widgets/chat_private_input_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

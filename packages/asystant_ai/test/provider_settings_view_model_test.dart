@@ -4,7 +4,7 @@ import 'dart:convert';
 import 'package:asystant_ai/asystant_ai.dart';
 import 'package:asystant_ai/src/model/provider_settings_state.dart';
 import 'package:asystant_ai/src/viewmodel/provider_settings_view_model.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';

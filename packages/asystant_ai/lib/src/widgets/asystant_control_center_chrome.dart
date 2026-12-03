@@ -1,6 +1,6 @@
 // keel-debt: 3 public types in one file; split when the next major allows
 //   moving declaring URIs.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:asystant_ai/src/theme/asystant_theme.dart';
 

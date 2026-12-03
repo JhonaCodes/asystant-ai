@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Content supplied by the host for the library's control-center welcome.
 @immutable

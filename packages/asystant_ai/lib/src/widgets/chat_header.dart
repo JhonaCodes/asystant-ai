@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:multiselect_field/multiselect_field.dart';
 
 import 'package:asystant_ai/src/l10n/asystant_strings.dart';

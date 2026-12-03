@@ -1,5 +1,5 @@
 import 'package:asystant_core/asystant_core.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import 'package:asystant_ai/src/model/private_input_request.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:asystant_ai/asystant_ai.dart';
 
 /// Reads application state without a network call or provider credential.

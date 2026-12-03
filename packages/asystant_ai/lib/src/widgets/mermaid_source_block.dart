@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
-import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
+import 'package:asystant_ai/src/widgets/markdown_theme_style_sheet.dart';
 
 /// Diagram source shown the way a Markdown code block is: what a message
 /// shows when its diagram cannot be drawn.
@@ -11,7 +11,7 @@ class MermaidSourceBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final sheet = MarkdownStyleSheet.fromTheme(Theme.of(context));
+    final sheet = Theme.of(context).markdownStyleSheet;
     return Container(
       clipBehavior: Clip.hardEdge,
       decoration: sheet.codeblockDecoration,

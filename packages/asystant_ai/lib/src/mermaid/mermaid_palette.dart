@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Colors a diagram is drawn with, derived from the host's color scheme so
 /// it reads in light and dark themes alike.

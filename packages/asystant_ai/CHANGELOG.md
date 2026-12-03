@@ -1,3 +1,16 @@
+## 0.13.0
+
+- Flutter 3.50: replaced the deprecated `package:flutter/material.dart` imports with `package:material_ui/material_ui.dart` (now a direct dependency), or `package:flutter/widgets.dart` where no Material widget is used. **Breaking**: requires Dart `^3.14.0` and Flutter `>=3.50.0`; older toolchains keep resolving 0.12.1.
+- Theme: widgets now read the `material_ui` theme. Hosts whose app still uses the `MaterialApp` of `package:flutter/material.dart` should migrate it to `material_ui` so the chat picks up their `ThemeData`.
+- Markdown messages build their style sheet from the `material_ui` theme with the same values `MarkdownStyleSheet.fromTheme` used, since `flutter_markdown_plus` only accepts the legacy `ThemeData`. No visual change.
+- Dependencies: `reactive_notifier ^2.19.0`, `flutter_svg ^2.5.1`, `url_launcher ^6.3.3`, `crypto ^3.0.8`.
+- Goldens regenerated for the Flutter 3.50 renderer (sub-pixel text differences only).
+
+## 0.12.1
+
+- Support `file_picker` 13 (`^13.0.0`). Its `PlatformFile.length()` now returns `int?`: a picked file whose size the platform cannot read is skipped as `AttachmentIssue.unreadable` and never loaded.
+- Wrap single-statement `if` bodies in braces, so the package passes the `curly_braces_in_flow_control_structures` lint. No behavior change.
+
 ## 0.12.0
 
 - The round limit is optional. `AsystantTurnLimits.unlimited()` lets a turn run until the model answers without tool calls (or the person stops it); `AsystantTurnLimits.maxRounds` is now `int?`, null meaning no limit. **Breaking** for code that reads `maxRounds` as an `int`.
